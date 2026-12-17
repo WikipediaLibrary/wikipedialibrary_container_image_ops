@@ -2,4 +2,4 @@
 
 A holding pen for [WikipediaLibrary](https://github.com/WikipediaLibrary) container registry automation.
 
-Currently requires a commit every 59 days to remain operational.
+Currently needs a commit every 59 days to remain operational.
